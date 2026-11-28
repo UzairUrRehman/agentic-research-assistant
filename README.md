@@ -71,20 +71,26 @@ The core orchestration runs on a stateful **LangGraph** `StateGraph` (`src/agent
 agentic_research_assistant/
 ├── src/
 │   ├── agent/
+│   │   ├── __init__.py
 │   │   ├── graph.py          # LangGraph nodes, conditional routers, and state schema
 │   │   └── llm_client.py     # Google GenAI client wrapper and generation config
 │   ├── rag/
+│   │   ├── __init__.py
 │   │   └── vector_store.py   # Text chunking, ChromaDB initialization, and similarity search
 │   ├── tools/
-│   │   ├── search.py         # Tavily web search integration
-│   │   └── fetch.py          # Trafilatura URL downloader and text extractor
+│   │   ├── __init__.py
+│   │   ├── fetch.py          # Trafilatura URL downloader and text extractor
+│   │   └── search.py         # Tavily web search integration
 │   └── ui/
-│       └── app.py            # Streamlit web application
-├── main.py                   # Command-Line Interface (CLI) entry point
-├── inspect_db.py             # Utility script to inspect stored chunks in ChromaDB
-├── requirements.txt          # Python dependencies
+│       ├── __init__.py
+│       ├── app.py            # Primary Streamlit web application
+│       ├── main.py           # Command-Line Interface (CLI) / secondary entry point
+│       ├── inspect_DB.py     # Utility script to inspect stored chunks in ChromaDB
+│       └── fakay_DB.py       # Utility script for seeding/testing local ChromaDB data
+├── .env.example              # Template for required environment variables
 ├── .gitignore                # Git ignore rules for secrets and local DBs
-└── README.md                 # Project documentation
+├── README.md                 # Project documentation
+└── requirements.txt          # Python dependencies
 ```
 
 ---
