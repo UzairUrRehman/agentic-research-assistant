@@ -86,7 +86,6 @@ agentic_research_assistant/
 │       ├── app.py            # Primary Streamlit web application
 │       ├── main.py           # Command-Line Interface (CLI) / secondary entry point
 │       ├── inspect_DB.py     # Utility script to inspect stored chunks in ChromaDB
-│       └── fakay_DB.py       # Utility script for seeding/testing local ChromaDB data
 ├── .env.example              # Template for required environment variables
 ├── .gitignore                # Git ignore rules for secrets and local DBs
 ├── README.md                 # Project documentation
